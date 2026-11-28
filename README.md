@@ -13,6 +13,18 @@ The primary goal of this project is to enhance my portfolio with a robust backen
 
 The application provides a REST API packaged as a Docker container, designed for serverless deployment. The implementation adheres to clean code principles and utilizes industry-standard technologies.
 
+### Challenges
+
+### Authentication & Authorization Policy
+
+#### Registration, log in
+
+#### JWT
+
+#### Roles & Permissions
+
+#### Swagger UI
+
 ### Architecture
 The project follows a traditional layered architecture pattern:
 
