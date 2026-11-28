@@ -28,20 +28,30 @@ The application provides a REST API packaged as a Docker container, designed for
 | 1 | ADMIN     | Role for a user which manages platform |
 | 2 | USER      | Role for shop customers                |
 
-##### Permission table
+<summary>Permission table</summary>
+
+<details>
 
 | #  | Request URI                         | Method   | ADMIN | USER |
 |----|-------------------------------------|----------|-------|------|
 | 1  | `/api/books`                        | `GET`    | ✔️   | ✔️   |
 | 2  | `/api/books`                        | `POST`   | ✔️   | ❌   |
 | 3  | `/api/books/{id}`                   | `GET`    | ✔️   | ✔️   |
-|   |                                     | `PUT`    | ✔️   | ❌   |
+|    |                                     | `PUT`    | ✔️   | ❌   |
 |    |                                     | `DELETE` | ✔️   | ❌   |
 | 4  | `/api/books/search`                 | `GET`    | ✔️   | ✔️   |
 | 5  | `/api/cart`                         | `GET`    | ❌   | ✔️   |
 |    |                                     | `POST`   | ❌   | ✔️   |
-| 6  | `/api/cart/cart-items/{cartItemId}` | `PUT`   | ❌   | ✔️   |
-||                                     | `DELETE` | ❌   | ✔️   |
+| 6  | `/api/cart/cart-items/{cartItemId}` | `PUT`    | ❌   | ✔️   |
+|    |                                     | `DELETE` | ❌   | ✔️   |
+| 7  | `/api/categories`                   | `GET`    | ✔️   | ✔️   |
+|    |                                     | `POST`   | ✔️   | ❌   |
+| 8  | `/api/categories/{id}`              | `GET`    | ✔️   | ✔️   |
+|    |                                     | `PUT`    | ✔️   | ❌   |
+|    |                                     | `DELETE` | ✔️   | ❌   |
+| 9  | `/api/categories/{id}/books`        | `GET`    | ✔️   | ✔️   |
+
+</details>
 
 #### Swagger UI
 
