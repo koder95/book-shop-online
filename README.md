@@ -23,6 +23,22 @@ The application provides a REST API packaged as a Docker container, designed for
 
 #### Roles & Permissions
 
+| Role name | Description                            |
+|-----------|----------------------------------------|
+| ADMIN     | Role for a user which manages platform |
+| USER      | Role for shop customers                |
+
+##### Permission table
+
+| Request URI         | Method   | ADMIN | USER |
+|---------------------|----------|-------|------|
+| `/api/books`        | `GET`    | ✔️   | ✔️   |
+| `/api/books`        | `POST`   | ✔️   | ❌   |
+| `/api/books/{id}`   | `GET`    | ✔️   | ✔️   |
+|                     | `PUT`    | ✔️   | ❌   |
+|                     | `DELETE` | ✔️   | ❌   |
+| `/api/books/search` | `GET`    | ✔️   | ✔️   |
+
 #### Swagger UI
 
 ### Architecture
